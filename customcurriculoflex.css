@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.page{
+    font-family: "Open Sans", sans-serif;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    span{
+        font-weight: bold;
+    }
+}
+
+.division{
+     border: 3px solid rgb(177, 177, 177);
+}
+
+.division2{
+    margin-bottom: 30px;
+    hr {
+  border: none;
+  border-top: 2px solid rgb(177, 177, 177);
+}
+}
+.left{
+    background: rgb(1, 51, 102);
+    display: flex;
+    flex-direction: column;
+    flex: 25%;
+}
+
+.right2{
+    background: rgb(1, 51, 102);
+    display: flex;
+    flex-direction: column;
+    flex: 5%;
+}
+
+.right{
+    background: rgb(165, 220, 255);
+    display: flex;
+    flex-direction: column;
+    flex: 70%;
+}
+
+.photo{
+    margin-top: 30px;
+    justify-items: center;
+    img{
+        border-radius: 50%;
+    }
+    margin-bottom: 30px;
+}
+
+.contact{
+    h3{
+        margin-bottom: 10px;
+    }
+    color: aliceblue;
+    margin-left: 30px;
+    margin-bottom: 30px;
+}
+
+.link{
+    color: aliceblue;
+    margin-left: 30px;
+    margin-bottom: 25px;
+    h3{
+        margin-bottom: 10px;
+    }
+    a{
+        text-decoration: none;
+        color: rgb(146, 146, 150);
+    }
+}
+
+.language{
+    h3{
+        margin-bottom: 10px;
+    }
+    color: aliceblue;
+    margin-left: 30px;
+    margin-bottom: 25px;
+}
+
+.skills{
+    h3{
+        margin-bottom: 10px;
+    }
+    color: aliceblue;
+    margin-left: 30px;
+    margin-bottom: 20px;
+}
+
+.title{
+    color: rgb(71, 71, 71);
+    margin-top: 20px;
+    margin-left: 30px;
+    margin-bottom: 30px;
+    h1{
+        margin-bottom: 15px;
+    }
+    }
+
+.training{
+    color: rgb(58, 58, 58);
+    margin-left: 50px;
+    margin-bottom: 40px;
+    h3{
+       margin-bottom: 10px; 
+    }
+    line-height: 1.5
+}
+
+.works{
+    color: rgb(58, 58, 58);
+    margin-left: 50px;
+    margin-bottom: 10px;
+    h3{
+       margin-bottom: 20px; 
+    }
+    line-height: 1.5
+}
+
+.work1{
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.work2{
+    margin-top: 10px;
+}
